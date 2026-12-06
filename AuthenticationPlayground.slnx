@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AuthenticationPlayground.Angular/AuthenticationPlayground.Angular.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="AuthenticationPlayground.Api/AuthenticationPlayground.csproj" />
+</Solution>
